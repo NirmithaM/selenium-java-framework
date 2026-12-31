@@ -1,0 +1,32 @@
+# Maven build files
+target/
+pom.xml.versionsBackup
+
+# Compiled Java files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test execution artifacts
+screenshots/
+downloads/
+allure-results/
+allure-report/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example

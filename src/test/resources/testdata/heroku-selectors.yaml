@@ -1,0 +1,41 @@
+
+dropdown:
+  pageHeading: "h3"
+  selectElement: "#dropdown"
+
+checkboxes:
+  pageHeading: "h3"
+  checkboxInputs: "#checkboxes input[type='checkbox']"
+
+dynamicControls:
+  pageHeading: ".example > h4"
+
+  checkboxContainer: "#checkbox"
+  checkboxButton: "#checkbox-example button"
+  checkboxMessage: "#checkbox-example #message"
+
+  textInput: "#input-example input[type='text']"
+  inputButton: "#input-example button"
+  inputMessage: "#input-example #message"
+
+
+dynamicLoading:
+  pageHeading: ".example > h3"
+  exampleHeading: ".example > h4"
+  startButton: "#start button"
+  finishContainer: "#finish"
+  finishText: "#finish h4"
+
+
+javascriptAlerts:
+  pageHeading: "h3"
+  alertButton: "button[onclick='jsAlert()']"
+  confirmButton: "button[onclick='jsConfirm()']"
+  promptButton: "button[onclick='jsPrompt()']"
+  result: "#result"
+
+
+multipleWindows:
+  pageHeading: "h3"
+  openNewWindowLink: "a[href='/windows/new']"
+  newWindowHeading: "h3"

@@ -1,0 +1,13 @@
+application:
+  saucedemo:
+    baseUrl: "https://www.saucedemo.com/"
+
+  heroku:
+    baseUrl: "https://the-internet.herokuapp.com"
+
+browser:
+  name: "chrome"
+  headless: false
+
+timeouts:
+  explicitWaitSeconds: 10

@@ -1,0 +1,85 @@
+
+dropdown:
+  path: "/dropdown"
+  pageHeading: "Dropdown List"
+  defaultOption: "Please select an option"
+  expectedOptions:
+    - "Please select an option"
+    - "Option 1"
+    - "Option 2"
+
+
+checkboxes:
+  path: "/checkboxes"
+  pageHeading: "Checkboxes"
+  expectedCheckboxCount: 2
+  firstCheckboxInitiallySelected: false
+  secondCheckboxInitiallySelected: true
+
+
+dynamicControls:
+  path: "/dynamic_controls"
+  pageHeading: "Dynamic Controls"
+
+  checkbox:
+    initiallyDisplayed: true
+    initialButtonText: "Remove"
+    removedButtonText: "Add"
+    restoredButtonText: "Remove"
+    removedMessage: "It's gone!"
+    restoredMessage: "It's back!"
+
+  input:
+    initiallyEnabled: false
+    initialButtonText: "Enable"
+    enabledButtonText: "Disable"
+    disabledButtonText: "Enable"
+    enabledMessage: "It's enabled!"
+    disabledMessage: "It's disabled!"
+
+
+dynamicLoading:
+  pathPrefix: "/dynamic_loading/"
+  pageHeading: "Dynamically Loaded Page Elements"
+  expectedMessage: "Hello World!"
+
+  examples:
+    "1":
+      exampleHeading: "Example 1: Element on page that is hidden"
+      initialElementState: "hidden"
+
+    "2":
+      exampleHeading: "Example 2: Element rendered after the fact"
+      initialElementState: "absent"
+
+
+javascriptAlerts:
+  path: "/javascript_alerts"
+  pageHeading: "JavaScript Alerts"
+
+  alert:
+    message: "I am a JS Alert"
+
+  confirm:
+    message: "I am a JS Confirm"
+
+  prompt:
+    message: "I am a JS prompt"
+    inputText: "Nimmi Selenium"
+
+  expectedResults:
+    alertAccepted: "You successfully clicked an alert"
+    confirmAccepted: "You clicked: Ok"
+    confirmDismissed: "You clicked: Cancel"
+    promptAccepted: "You entered: Nimmi Selenium"
+
+
+multipleWindows:
+  path: "/windows"
+  pageHeading: "Opening a new window"
+
+  newWindowPath: "/windows/new"
+  newWindowHeading: "New Window"
+
+  expectedWindowCount: 2
+  expectedParentWindowCount: 1
